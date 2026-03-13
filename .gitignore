@@ -1,0 +1,11 @@
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# Python overrides
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
